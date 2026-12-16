@@ -19,7 +19,7 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "LUMIÈRE Nail Atelier — Nghệ Thuật Chăm Sóc Móng & Đặt Lịch",
+  title: "demo  Nail Atelier — Nghệ Thuật Chăm Sóc Móng & Đặt Lịch",
   description:
     "Tiệm nail phong cách Quiet Luxury tại trung tâm TP.HCM. Sơn gel Nhật/Hàn, úp móng Gel-X, Nail Art tinh tế & Nailbox thiết kế riêng. Đặt lịch online nhanh trong 30 giây.",
 };

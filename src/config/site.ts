@@ -1,5 +1,5 @@
 export const SITE_CONFIG = {
-  brandName: "LUMIÈRE",
+  brandName: "demo",
   brandTagline: "Nail Atelier",
   fullName: "LUMIÈRE Nail Atelier",
   openingHours: {

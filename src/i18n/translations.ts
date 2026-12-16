@@ -1,6 +1,10 @@
 export type Locale = "vi" | "en";
 
-export type ServiceCategoryKey = "care_gel" | "extension" | "art_nailbox" | "spa_combo";
+export type ServiceCategoryKey =
+  | "care_gel"
+  | "extension"
+  | "art_nailbox"
+  | "spa_combo";
 
 export interface ServiceItem {
   id: string;
@@ -27,7 +31,13 @@ export interface GalleryItem {
   serviceHint: string;
   finish: string;
   palette: [string, string, string];
-  motif: "pearl-glazed" | "micro-french" | "cat-eye" | "champagne-ombre" | "rose-marble" | "botanical-gold";
+  motif:
+    | "pearl-glazed"
+    | "micro-french"
+    | "cat-eye"
+    | "champagne-ombre"
+    | "rose-marble"
+    | "botanical-gold";
 }
 
 export interface TranslationSchema {
@@ -181,7 +191,7 @@ export interface TranslationSchema {
 export const TRANSLATIONS: Record<Locale, TranslationSchema> = {
   vi: {
     meta: {
-      title: "LUMIÈRE Nail Atelier — Nghệ Thuật Chăm Sóc Móng & Đặt Lịch",
+      title: "demo Nail Atelier — Nghệ Thuật Chăm Sóc Móng & Đặt Lịch",
       description:
         "Tiệm nail phong cách Quiet Luxury tại trung tâm TP.HCM. Sơn gel Nhật/Hàn, úp móng Gel-X, Nail Art tinh tế & Nailbox thiết kế riêng. Đặt lịch online nhanh trong 30 giây.",
     },
@@ -248,7 +258,8 @@ export const TRANSLATIONS: Record<Locale, TranslationSchema> = {
         { value: "1:1", label: "Khử trùng dụng cụ chuẩn y khoa" },
       ],
       featuredNoteTitle: "Ưu đãi đặt lịch trước",
-      featuredNoteDesc: "Giảm 10% tổng hóa đơn & miễn phí tháo sơn gel cũ khi đặt hẹn online.",
+      featuredNoteDesc:
+        "Giảm 10% tổng hóa đơn & miễn phí tháo sơn gel cũ khi đặt hẹn online.",
     },
     services: {
       eyebrow: "MENU DỊCH VỤ & BẢNG GIÁ",
@@ -271,7 +282,8 @@ export const TRANSLATIONS: Record<Locale, TranslationSchema> = {
           name: "Chăm sóc móng chuẩn Nga (Russian Manicure)",
           price: "120.000đ",
           duration: "40 phút",
-          description: "Làm sạch biểu bì tỉ mỉ bằng đầu mài chuyên dụng, dũa form chuẩn và dưỡng dầu phục hồi.",
+          description:
+            "Làm sạch biểu bì tỉ mỉ bằng đầu mài chuyên dụng, dũa form chuẩn và dưỡng dầu phục hồi.",
         },
         {
           id: "signature-gel",
@@ -279,7 +291,8 @@ export const TRANSLATIONS: Record<Locale, TranslationSchema> = {
           name: "Sơn Gel Trơn / Sơn Thạch Hàn Quốc",
           price: "160.000đ",
           duration: "50 phút",
-          description: "Bảng màu 250+ tone nude, cashmere, thạch trong suốt và mắt mèo ánh lụa bền màu 3–4 tuần.",
+          description:
+            "Bảng màu 250+ tone nude, cashmere, thạch trong suốt và mắt mèo ánh lụa bền màu 3–4 tuần.",
           badge: "Được yêu thích",
         },
         {
@@ -288,7 +301,8 @@ export const TRANSLATIONS: Record<Locale, TranslationSchema> = {
           name: "Sơn Cứng Móng / Tạo Cầu BIAB",
           price: "220.000đ",
           duration: "60 phút",
-          description: "Gia cố nền móng thật mỏng yếu bằng lớp Builder Gel tạo độ cong tự nhiên, hạn chế gãy tách.",
+          description:
+            "Gia cố nền móng thật mỏng yếu bằng lớp Builder Gel tạo độ cong tự nhiên, hạn chế gãy tách.",
         },
         {
           id: "gel-x-extension",
@@ -296,7 +310,8 @@ export const TRANSLATIONS: Record<Locale, TranslationSchema> = {
           name: "Úp Móng Gel-X Cao Cấp",
           price: "290.000đ",
           duration: "75 phút",
-          description: "Nối dài móng tự nhiên bằng tip Soft Gel siêu nhẹ, ôm khít bề mặt, không gây nặng tay.",
+          description:
+            "Nối dài móng tự nhiên bằng tip Soft Gel siêu nhẹ, ôm khít bề mặt, không gây nặng tay.",
           badge: "Best Seller",
         },
         {
@@ -305,7 +320,8 @@ export const TRANSLATIONS: Record<Locale, TranslationSchema> = {
           name: "Đắp Polygel / Đắp Bột Form Tự Chọn",
           price: "380.000đ",
           duration: "90 phút",
-          description: "Tạo form Almond, Coffin hoặc Stiletto sắc nét, bền chắc, phù hợp cho thiết kế đính đá.",
+          description:
+            "Tạo form Almond, Coffin hoặc Stiletto sắc nét, bền chắc, phù hợp cho thiết kế đính đá.",
         },
         {
           id: "signature-nail-art",
@@ -313,7 +329,8 @@ export const TRANSLATIONS: Record<Locale, TranslationSchema> = {
           name: "Gói Nail Art Thiết Kế (Ombre / Tráng Gương / Vẽ French)",
           price: "280.000đ",
           duration: "80 phút",
-          description: "Thiết kế tinh giản chuẩn editorial: tráng gương ngọc trai, micro-French, ẩn xà cừ hoặc vẽ tay.",
+          description:
+            "Thiết kế tinh giản chuẩn editorial: tráng gương ngọc trai, micro-French, ẩn xà cừ hoặc vẽ tay.",
           badge: "Signature",
         },
         {
@@ -322,7 +339,8 @@ export const TRANSLATIONS: Record<Locale, TranslationSchema> = {
           name: "Nailbox Thiết Kế Thủ Công Theo Size Tay",
           price: "260.000đ",
           duration: "Đo size 15 phút",
-          description: "Vẽ tay 100% bằng sơn gel salon, kèm bộ keo dán, miếng dán silicon & dũa mini, tái sử dụng nhiều lần.",
+          description:
+            "Vẽ tay 100% bằng sơn gel salon, kèm bộ keo dán, miếng dán silicon & dũa mini, tái sử dụng nhiều lần.",
         },
         {
           id: "botanical-pedicure",
@@ -330,21 +348,23 @@ export const TRANSLATIONS: Record<Locale, TranslationSchema> = {
           name: "Combo Chà Gót Hồng & Spa Chân Thảo Mộc",
           price: "240.000đ",
           duration: "65 phút",
-          description: "Ngâm chân muối hồng hoa cúc, tẩy tế bào chết, chà gót mịn màng và massage thư giãn.",
+          description:
+            "Ngâm chân muối hồng hoa cúc, tẩy tế bào chết, chà gót mịn màng và massage thư giãn.",
         },
         {
           id: "lumiere-full-ritual",
           category: "spa_combo",
-          name: "LUMIÈRE Full Ritual (Tay + Chân + Sơn Gel)",
+          name: "demo Full Ritual (Tay + Chân + Sơn Gel)",
           price: "490.000đ",
           duration: "110 phút",
-          description: "Trọn gói chăm sóc tay & chân cao cấp kèm sơn gel Hàn Quốc, ủ dưỡng parafin ấm và trà hoa.",
+          description:
+            "Trọn gói chăm sóc tay & chân cao cấp kèm sơn gel Hàn Quốc, ủ dưỡng parafin ấm và trà hoa.",
           badge: "Tiết kiệm 15%",
         },
       ],
     },
     ritual: {
-      eyebrow: "THE LUMIÈRE RITUAL",
+      eyebrow: "THE demo RITUAL",
       title: "Ba Nhịp Chậm Cho Đôi Tay Hoàn Mỹ",
       subtitle:
         "Không vội vã, không tiếng ồn — mỗi buổi hẹn là một khoảng lặng tái tạo năng lượng.",
@@ -355,7 +375,8 @@ export const TRANSLATIONS: Record<Locale, TranslationSchema> = {
           title: "Đo Tỉ Lệ Form Móng & Chọn Sắc Độ",
           description:
             "Kỹ thuật viên phân tích độ khỏe nền móng, tông da và phong cách cá nhân để gợi ý dáng móng cùng bảng màu tôn tay nhất.",
-          detail: "Bộ kềm & đầu mài riêng biệt được tiệt trùng tia UV + Autoclave mở niêm phong trước mặt khách.",
+          detail:
+            "Bộ kềm & đầu mài riêng biệt được tiệt trùng tia UV + Autoclave mở niêm phong trước mặt khách.",
         },
         {
           number: "02",
@@ -363,7 +384,8 @@ export const TRANSLATIONS: Record<Locale, TranslationSchema> = {
           title: "Sơn Gel Mỏng Mịn & Đèn LED Không Sạm Da",
           description:
             "Từng lớp base, màu và top coat được tán mỏng đều sát chân móng với độ bóng gương kéo dài hơn 25 ngày.",
-          detail: "100% dòng sơn 9-Free không hóa chất độc hại, an toàn cho mẹ bầu và móng nhạy cảm.",
+          detail:
+            "100% dòng sơn 9-Free không hóa chất độc hại, an toàn cho mẹ bầu và móng nhạy cảm.",
         },
         {
           number: "03",
@@ -386,7 +408,8 @@ export const TRANSLATIONS: Record<Locale, TranslationSchema> = {
           id: "glazed-pearl",
           title: "Glazed Cashmere Pearl",
           styleTag: "Tráng gương ngọc trai",
-          serviceHint: "Gói Nail Art Thiết Kế (Ombre / Tráng Gương / Vẽ French)",
+          serviceHint:
+            "Gói Nail Art Thiết Kế (Ombre / Tráng Gương / Vẽ French)",
           finish: "Sơn thạch sữa + bột chrome ngọc trai mịn",
           palette: ["#F7EFE8", "#E6D3C3", "#C69C6D"],
           motif: "pearl-glazed",
@@ -422,7 +445,8 @@ export const TRANSLATIONS: Record<Locale, TranslationSchema> = {
           id: "rose-quartz",
           title: "Rose Quartz Marble",
           styleTag: "Vân đá thạch anh",
-          serviceHint: "Gói Nail Art Thiết Kế (Ombre / Tráng Gương / Vẽ French)",
+          serviceHint:
+            "Gói Nail Art Thiết Kế (Ombre / Tráng Gương / Vẽ French)",
           finish: "Loang vân đá hồng đất điểm lá vàng 24K",
           palette: ["#F4E4E0", "#D5A79D", "#C69C6D"],
           motif: "rose-marble",
@@ -461,7 +485,8 @@ export const TRANSLATIONS: Record<Locale, TranslationSchema> = {
         timePlaceholder: "Chọn khung giờ (09:00 – 20:30)",
         guests: "Số lượng khách",
         notes: "Ghi chú thêm (tuỳ chọn)",
-        notesPlaceholder: "Ví dụ: cần tháo sơn gel cũ, thích mẫu Glazed Pearl, đi cùng bạn...",
+        notesPlaceholder:
+          "Ví dụ: cần tháo sơn gel cũ, thích mẫu Glazed Pearl, đi cùng bạn...",
       },
       guestOptions: [
         { value: "1", label: "1 khách (Đi một mình)" },
@@ -481,20 +506,25 @@ export const TRANSLATIONS: Record<Locale, TranslationSchema> = {
         "Chưa cấu hình NEXT_PUBLIC_GAS_URL trong file .env.local. Vui lòng xem hướng dẫn trong README.md để kết nối Google Apps Script.",
       iframeNotice: "Đã gửi lịch hẹn qua chế độ dự phòng an toàn (iframe).",
       retryBannerTitle: "Bạn có lịch hẹn chưa gửi được do mất mạng",
-      retryBannerDesc: "Nhấn gửi lại ngay khi có kết nối để không phải nhập lại thông tin.",
+      retryBannerDesc:
+        "Nhấn gửi lại ngay khi có kết nối để không phải nhập lại thông tin.",
       retryButton: "Gửi lại ngay",
       dismissButton: "Bỏ qua",
       antiSpam: {
-        tooFast: "Bạn thao tác quá nhanh. Vui lòng kiểm tra lại thông tin và thử gửi lại sau 3 giây.",
-        cooldownActive: "Bạn vừa đặt lịch thành công. Vui lòng chờ {s}s trước khi gửi lịch hẹn tiếp theo.",
+        tooFast:
+          "Bạn thao tác quá nhanh. Vui lòng kiểm tra lại thông tin và thử gửi lại sau 3 giây.",
+        cooldownActive:
+          "Bạn vừa đặt lịch thành công. Vui lòng chờ {s}s trước khi gửi lịch hẹn tiếp theo.",
         blockedTitle: "Yêu cầu tạm thời bị giới hạn",
       },
       validation: {
         nameRequired: "Vui lòng nhập họ và tên (tối thiểu 2 ký tự).",
-        phoneInvalid: "Số điện thoại Việt Nam phải gồm 10 chữ số (bắt đầu bằng 03, 05, 07, 08 hoặc 09).",
+        phoneInvalid:
+          "Số điện thoại Việt Nam phải gồm 10 chữ số (bắt đầu bằng 03, 05, 07, 08 hoặc 09).",
         serviceRequired: "Vui lòng chọn dịch vụ bạn muốn đặt.",
         dateInvalid: "Ngày hẹn phải từ hôm nay trở đi.",
-        timeInvalid: "Vui lòng chọn khung giờ trong giờ mở cửa (09:00 – 20:30).",
+        timeInvalid:
+          "Vui lòng chọn khung giờ trong giờ mở cửa (09:00 – 20:30).",
       },
     },
     footer: {
@@ -504,7 +534,7 @@ export const TRANSLATIONS: Record<Locale, TranslationSchema> = {
       hoursEveryday: "Thứ 2 – Chủ Nhật: 09:00 – 21:00",
       contactTitle: "Liên hệ",
       navigationTitle: "Khám phá",
-      copyright: "© 2026 LUMIÈRE Nail Atelier. Mọi quyền được bảo lưu.",
+      copyright: "© 2026 demo Nail Atelier. Mọi quyền được bảo lưu.",
     },
     floating: {
       zaloLabel: "Nhắn Zalo",
@@ -514,7 +544,7 @@ export const TRANSLATIONS: Record<Locale, TranslationSchema> = {
   },
   en: {
     meta: {
-      title: "LUMIÈRE Nail Atelier — Quiet Luxury Nail Care & Booking",
+      title: "demo Nail Atelier — Quiet Luxury Nail Care & Booking",
       description:
         "A serene Quiet Luxury nail studio in Ho Chi Minh City. Japanese & Korean organic gel, Gel-X extensions, editorial nail art & custom Nailbox. Book online in 30 seconds.",
     },
@@ -581,7 +611,8 @@ export const TRANSLATIONS: Record<Locale, TranslationSchema> = {
         { value: "1:1", label: "Hospital-Grade Sterilization" },
       ],
       featuredNoteTitle: "Online Booking Privilege",
-      featuredNoteDesc: "Enjoy 10% off your first online visit & complimentary gentle gel soak-off.",
+      featuredNoteDesc:
+        "Enjoy 10% off your first online visit & complimentary gentle gel soak-off.",
     },
     services: {
       eyebrow: "CURATED SERVICE MENU",
@@ -604,7 +635,8 @@ export const TRANSLATIONS: Record<Locale, TranslationSchema> = {
           name: "Signature Russian Manicure",
           price: "120.000đ",
           duration: "40 mins",
-          description: "Precision e-file cuticle refinement, balanced nail shaping, and nourishing botanical oil.",
+          description:
+            "Precision e-file cuticle refinement, balanced nail shaping, and nourishing botanical oil.",
         },
         {
           id: "signature-gel",
@@ -612,7 +644,8 @@ export const TRANSLATIONS: Record<Locale, TranslationSchema> = {
           name: "Japanese / Korean Gel Manicure",
           price: "160.000đ",
           duration: "50 mins",
-          description: "250+ curated cashmere nudes, syrup jellies, and silk cat-eye hues lasting 3–4 weeks.",
+          description:
+            "250+ curated cashmere nudes, syrup jellies, and silk cat-eye hues lasting 3–4 weeks.",
           badge: "Most Loved",
         },
         {
@@ -621,7 +654,8 @@ export const TRANSLATIONS: Record<Locale, TranslationSchema> = {
           name: "BIAB Structured Overlay",
           price: "220.000đ",
           duration: "60 mins",
-          description: "Strengthens natural nails with an architectural apex in flexible builder gel.",
+          description:
+            "Strengthens natural nails with an architectural apex in flexible builder gel.",
         },
         {
           id: "gel-x-extension",
@@ -629,7 +663,8 @@ export const TRANSLATIONS: Record<Locale, TranslationSchema> = {
           name: "Apres-Style Soft Gel-X Extensions",
           price: "290.000đ",
           duration: "75 mins",
-          description: "Featherlight full-cover soft gel extensions with seamless, natural-feeling fit.",
+          description:
+            "Featherlight full-cover soft gel extensions with seamless, natural-feeling fit.",
           badge: "Best Seller",
         },
         {
@@ -638,7 +673,8 @@ export const TRANSLATIONS: Record<Locale, TranslationSchema> = {
           name: "Polygel / Sculpted Acrylic Extensions",
           price: "380.000đ",
           duration: "90 mins",
-          description: "Custom Almond, Coffin, or Stiletto silhouettes built for durability and intricate art.",
+          description:
+            "Custom Almond, Coffin, or Stiletto silhouettes built for durability and intricate art.",
         },
         {
           id: "signature-nail-art",
@@ -646,7 +682,8 @@ export const TRANSLATIONS: Record<Locale, TranslationSchema> = {
           name: "Editorial Nail Art Set (Chrome / Ombré / French)",
           price: "280.000đ",
           duration: "80 mins",
-          description: "Bespoke minimalist artistry: glazed pearl chrome, micro-French, shell inlay, or fine brushwork.",
+          description:
+            "Bespoke minimalist artistry: glazed pearl chrome, micro-French, shell inlay, or fine brushwork.",
           badge: "Signature",
         },
         {
@@ -655,7 +692,8 @@ export const TRANSLATIONS: Record<Locale, TranslationSchema> = {
           name: "Bespoke Hand-Painted Nailbox",
           price: "260.000đ",
           duration: "15 mins sizing",
-          description: "Salon-grade reusable press-on set painted to your exact nail dimensions with full prep kit.",
+          description:
+            "Salon-grade reusable press-on set painted to your exact nail dimensions with full prep kit.",
         },
         {
           id: "botanical-pedicure",
@@ -663,21 +701,23 @@ export const TRANSLATIONS: Record<Locale, TranslationSchema> = {
           name: "Botanical Heel Renewal Spa Pedicure",
           price: "240.000đ",
           duration: "65 mins",
-          description: "Chamomile mineral soak, gentle exfoliation, heel smoothing, and restorative leg massage.",
+          description:
+            "Chamomile mineral soak, gentle exfoliation, heel smoothing, and restorative leg massage.",
         },
         {
           id: "lumiere-full-ritual",
           category: "spa_combo",
-          name: "LUMIÈRE Full Ritual (Mani + Pedi + Gel)",
+          name: "demo Full Ritual (Mani + Pedi + Gel)",
           price: "490.000đ",
           duration: "110 mins",
-          description: "Complete hand & foot sanctuary with Korean gel color, warm paraffin wrap, and floral tea.",
+          description:
+            "Complete hand & foot sanctuary with Korean gel color, warm paraffin wrap, and floral tea.",
           badge: "Save 15%",
         },
       ],
     },
     ritual: {
-      eyebrow: "THE LUMIÈRE RITUAL",
+      eyebrow: "THE demo RITUAL",
       title: "Three Unhurried Moments of Care",
       subtitle:
         "No rush, no noise — every appointment is designed as a quiet sensory pause.",
@@ -688,7 +728,8 @@ export const TRANSLATIONS: Record<Locale, TranslationSchema> = {
           title: "Tailored Shape & Skin-Tone Pairing",
           description:
             "Your artist evaluates nail health, undertone, and lifestyle to recommend the most flattering silhouette and palette.",
-          detail: "Individually sealed UV + Autoclave sterilized instrument pouch opened right before your eyes.",
+          detail:
+            "Individually sealed UV + Autoclave sterilized instrument pouch opened right before your eyes.",
         },
         {
           number: "02",
@@ -696,7 +737,8 @@ export const TRANSLATIONS: Record<Locale, TranslationSchema> = {
           title: "Ultra-Thin Gel & Low-Heat LED Curing",
           description:
             "Precision cuticle-flush layers deliver a mirror-like gloss that remains chip-free for over 25 days.",
-          detail: "100% 9-Free non-toxic formulations, gentle for expecting mothers and sensitive nails.",
+          detail:
+            "100% 9-Free non-toxic formulations, gentle for expecting mothers and sensitive nails.",
         },
         {
           number: "03",
@@ -765,7 +807,8 @@ export const TRANSLATIONS: Record<Locale, TranslationSchema> = {
           title: "Atelier Botanical Foil",
           styleTag: "Bespoke Foil",
           serviceHint: "Bespoke Hand-Painted Nailbox",
-          finish: "Rice-milk gel encapsulating delicate dried blooms & gold linework",
+          finish:
+            "Rice-milk gel encapsulating delicate dried blooms & gold linework",
           palette: ["#F6F1E7", "#D8C4A8", "#B68D58"],
           motif: "botanical-gold",
         },
@@ -794,7 +837,8 @@ export const TRANSLATIONS: Record<Locale, TranslationSchema> = {
         timePlaceholder: "Select time (09:00 – 20:30)",
         guests: "Number of Guests",
         notes: "Special Notes (optional)",
-        notesPlaceholder: "E.g., need gel removal, inspired by Glazed Pearl, coming with a friend...",
+        notesPlaceholder:
+          "E.g., need gel removal, inspired by Glazed Pearl, coming with a friend...",
       },
       guestOptions: [
         { value: "1", label: "1 Guest (Solo visit)" },
@@ -812,22 +856,28 @@ export const TRANSLATIONS: Record<Locale, TranslationSchema> = {
         "We could not reach the booking server right now. Your details are safely saved in your browser so you can retry with one click.",
       errorNoConfig:
         "NEXT_PUBLIC_GAS_URL is not configured in .env.local yet. Please follow README.md to connect your Google Apps Script Web App.",
-      iframeNotice: "Your booking was delivered via safe fallback mode (iframe).",
+      iframeNotice:
+        "Your booking was delivered via safe fallback mode (iframe).",
       retryBannerTitle: "You have an unsent booking saved offline",
-      retryBannerDesc: "Tap retry once your connection is back — no need to re-type.",
+      retryBannerDesc:
+        "Tap retry once your connection is back — no need to re-type.",
       retryButton: "Retry now",
       dismissButton: "Dismiss",
       antiSpam: {
-        tooFast: "Submitted too quickly. Please review your details and try again in a few seconds.",
-        cooldownActive: "You just booked an appointment. Please wait {s}s before sending another request.",
+        tooFast:
+          "Submitted too quickly. Please review your details and try again in a few seconds.",
+        cooldownActive:
+          "You just booked an appointment. Please wait {s}s before sending another request.",
         blockedTitle: "Request Temporarily Limited",
       },
       validation: {
         nameRequired: "Please enter your full name (at least 2 characters).",
-        phoneInvalid: "Please enter a valid 10-digit Vietnamese phone number (starts with 03, 05, 07, 08, or 09).",
+        phoneInvalid:
+          "Please enter a valid 10-digit Vietnamese phone number (starts with 03, 05, 07, 08, or 09).",
         serviceRequired: "Please select a service.",
         dateInvalid: "Booking date must be today or later.",
-        timeInvalid: "Please select a time within opening hours (09:00 – 20:30).",
+        timeInvalid:
+          "Please select a time within opening hours (09:00 – 20:30).",
       },
     },
     footer: {
@@ -837,7 +887,7 @@ export const TRANSLATIONS: Record<Locale, TranslationSchema> = {
       hoursEveryday: "Mon – Sun: 09:00 – 21:00",
       contactTitle: "Contact",
       navigationTitle: "Explore",
-      copyright: "© 2026 LUMIÈRE Nail Atelier. All rights reserved.",
+      copyright: "© 2026 demo Nail Atelier. All rights reserved.",
     },
     floating: {
       zaloLabel: "Chat Zalo",
