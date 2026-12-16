@@ -1,0 +1,143 @@
+@import "tailwindcss";
+
+:root {
+  --bg-primary: #faf7f2;
+  --bg-ivory: #f3ece2;
+  --bg-sand: #efe7dc;
+  --ink-primary: #2c221e;
+  --ink-muted: #6e5f56;
+  --border-hairline: #e4d9cb;
+  --accent-gold: #c69c6d;
+  --accent-gold-deep: #a67c4e;
+  --accent-rose: #c48b7b;
+  --state-success: #5e7461;
+  --state-error: #b84a39;
+}
+
+@theme inline {
+  --color-cashmere: var(--bg-primary);
+  --color-ivory: var(--bg-ivory);
+  --color-sand: var(--bg-sand);
+  --color-espresso: var(--ink-primary);
+  --color-taupe: var(--ink-muted);
+  --color-hairline: var(--border-hairline);
+  --color-champagne: var(--accent-gold);
+  --color-champagne-deep: var(--accent-gold-deep);
+  --color-rose-clay: var(--accent-rose);
+  --color-sage: var(--state-success);
+  --color-terracotta: var(--state-error);
+
+  --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  background-color: var(--bg-primary);
+  color: var(--ink-primary);
+  scroll-behavior: auto;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Fallback ambient backdrop when WebGL is unavailable or loading */
+.editorial-backdrop {
+  background:
+    radial-gradient(65% 55% at 78% 18%, rgba(232, 206, 181, 0.42) 0%, rgba(250, 247, 242, 0) 70%),
+    radial-gradient(50% 45% at 15% 65%, rgba(226, 193, 180, 0.28) 0%, rgba(250, 247, 242, 0) 72%),
+    linear-gradient(180deg, #faf7f2 0%, #f6f0e7 52%, #faf7f2 100%);
+}
+
+/* Editorial subtle paper grain overlay */
+.paper-grain {
+  background-image: radial-gradient(rgba(44, 34, 30, 0.035) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Prevent FOUC for GSAP autoAlpha reveal elements */
+.js-hero-line {
+  will-change: transform, opacity;
+}
+
+.js-reveal-card,
+.js-reveal-text {
+  will-change: transform, opacity;
+}
+
+/* Floating label styling for booking inputs */
+.editorial-field {
+  position: relative;
+}
+
+.editorial-input {
+  width: 100%;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--border-hairline);
+  padding: 1.6rem 0 0.65rem 0;
+  font-size: 0.975rem;
+  line-height: 1.4;
+  color: var(--ink-primary);
+  outline: none;
+  transition: border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.editorial-input:focus,
+.editorial-input:focus-visible {
+  outline: none;
+  border-bottom-color: transparent;
+}
+
+.editorial-label {
+  position: absolute;
+  left: 0;
+  top: 1.45rem;
+  max-width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 0.925rem;
+  line-height: 1.25;
+  color: var(--ink-muted);
+  pointer-events: none;
+  transform-origin: left top;
+  transition: transform 0.32s cubic-bezier(0.16, 1, 0.3, 1), color 0.25s ease;
+}
+
+.editorial-field[data-active="true"] .editorial-label,
+.editorial-input:focus + .editorial-label {
+  transform: translateY(-1.25rem) scale(0.82);
+  color: var(--accent-gold-deep);
+}
+
+.editorial-underline {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1.5px;
+  background: linear-gradient(90deg, var(--accent-gold), var(--accent-rose));
+  transform: scaleX(0);
+  transform-origin: left center;
+  pointer-events: none;
+}
+
+/* Accessible focus ring */
+:focus-visible {
+  outline: 2px solid var(--accent-gold);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js-hero-line,
+  .js-reveal-card,
+  .js-reveal-text {
+    will-change: auto;
+  }
+}
