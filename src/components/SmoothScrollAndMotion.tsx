@@ -12,6 +12,23 @@ const Scene3DCanvas = dynamic(() => import("./Scene3DCanvas"), {
 
 gsap.registerPlugin(ScrollTrigger);
 
+let activeLenis: Lenis | null = null;
+
+/**
+ * Cuộn mượt tới section bất kỳ thông qua chính instance Lenis (không bị xung đột rAF).
+ * Tự fallback về scrollIntoView khi bật prefers-reduced-motion.
+ */
+export function smoothScrollTo(selector: string, offset = -76) {
+  const el = document.querySelector<HTMLElement>(selector);
+  if (!el) return;
+
+  if (activeLenis) {
+    activeLenis.scrollTo(el, { offset, duration: 1.1 });
+  } else {
+    el.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+}
+
 export function SmoothScrollAndMotion() {
   const scrollProgressRef = useRef<number>(0);
 
@@ -33,8 +50,10 @@ export function SmoothScrollAndMotion() {
         lerp: 0.1,
         smoothWheel: true,
         syncTouch: true,
+        anchors: { offset: -76 },
         respectReducedMotion: true,
       });
+      activeLenis = lenis;
 
       lenis.on("scroll", ScrollTrigger.update);
 
@@ -228,6 +247,9 @@ export function SmoothScrollAndMotion() {
       mm?.revert();
       if (tickerCallback) {
         gsap.ticker.remove(tickerCallback);
+      }
+      if (activeLenis === lenis) {
+        activeLenis = null;
       }
       lenis?.destroy();
     };

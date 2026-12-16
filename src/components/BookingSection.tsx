@@ -90,16 +90,26 @@ export function BookingSection({
 
   useEffect(() => {
     if (!prefillTick) return;
-    setValues((prev) => ({
-      ...prev,
-      service: prefillService || prev.service,
-      notes: prefillNotes
-        ? prev.notes
-          ? `${prev.notes}\n${prefillNotes}`
-          : prefillNotes
-        : prev.notes,
-    }));
+    setValues((prev) => {
+      // Nếu vừa đặt thành công ở lần trước → reset sạch toàn bộ form, chỉ điền mẫu/dịch vụ mới chọn
+      const base =
+        status === "success"
+          ? { ...INITIAL_VALUES, date: getTodayISO() }
+          : prev;
+      return {
+        ...base,
+        service: prefillService || base.service,
+        notes: prefillNotes !== undefined ? prefillNotes : base.notes,
+      };
+    });
+    setErrors({});
     setStatus("idle");
+    setStatusMessage("");
+    setIsSpamError(false);
+    setHoneypot("");
+    setUsedIframeFallback(false);
+    formLoadedAtRef.current = Date.now();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [prefillService, prefillNotes, prefillTick]);
 
   // Animate success state with GSAP timeline (scale + autoAlpha)

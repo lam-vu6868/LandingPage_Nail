@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { SmoothScrollAndMotion } from "@/components/SmoothScrollAndMotion";
+import { SmoothScrollAndMotion, smoothScrollTo } from "@/components/SmoothScrollAndMotion";
 import { Navbar } from "@/components/Navbar";
 import { HeroSection } from "@/components/HeroSection";
 import { ServicesPricingSection } from "@/components/ServicesPricingSection";
@@ -20,8 +20,7 @@ export default function HomePage() {
   }>({ tick: 0 });
 
   const scrollToBooking = () => {
-    const el = document.getElementById("booking");
-    el?.scrollIntoView({ behavior: "smooth", block: "start" });
+    smoothScrollTo("#booking", -76);
   };
 
   const handleSelectService = (serviceName: string) => {
