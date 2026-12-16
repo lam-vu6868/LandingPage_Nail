@@ -1,7 +1,6 @@
 "use client";
 
 import { ArrowDownRight, CalendarCheck, Sparkles } from "lucide-react";
-import { SITE_CONFIG } from "@/config/site";
 import { useLanguage } from "@/i18n/LanguageContext";
 
 export function HeroSection() {
@@ -73,86 +72,7 @@ export function HeroSection() {
             </div>
           </div>
 
-          {/* Right Floating Atelier Card (lets the 3D Pearl/Gold sculpture breathe behind & around it) */}
-          <div className="js-hero-fade lg:col-span-5">
-            <div className="relative overflow-hidden rounded-3xl border border-hairline/90 bg-cashmere/72 p-6 shadow-xl shadow-espresso/5 backdrop-blur-md sm:p-8">
-              <div className="flex items-center justify-between border-b border-hairline/80 pb-4">
-                <span className="text-[11px] font-semibold tracking-[0.22em] text-champagne-deep uppercase">
-                  {SITE_CONFIG.fullName}
-                </span>
-                <span className="rounded-full bg-ivory px-3 py-1 text-[11px] font-medium text-espresso">
-                  {SITE_CONFIG.openingHours.display}
-                </span>
-              </div>
-
-              {/* Artistic Macro Nail Silhouette Plate */}
-              <div className="my-6 flex items-center justify-center rounded-2xl bg-gradient-to-br from-ivory via-cashmere to-sand/80 p-6">
-                <svg
-                  viewBox="0 0 260 160"
-                  className="h-36 w-full max-w-[260px]"
-                  role="img"
-                  aria-label="LUMIÈRE Quiet Luxury Nail Silhouette"
-                >
-                  <defs>
-                    <linearGradient id="nailPearl" x1="0%" y1="0%" x2="100%" y2="100%">
-                      <stop offset="0%" stopColor="#FFFDFB" />
-                      <stop offset="48%" stopColor="#F0E1D4" />
-                      <stop offset="100%" stopColor="#D7B79E" />
-                    </linearGradient>
-                    <linearGradient id="nailRose" x1="0%" y1="0%" x2="100%" y2="100%">
-                      <stop offset="0%" stopColor="#FAF1EC" />
-                      <stop offset="55%" stopColor="#E4C1B6" />
-                      <stop offset="100%" stopColor="#C9988A" />
-                    </linearGradient>
-                    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
-                      <stop offset="0%" stopColor="#DFC097" />
-                      <stop offset="50%" stopColor="#C69C6D" />
-                      <stop offset="100%" stopColor="#A67C4E" />
-                    </linearGradient>
-                  </defs>
-                  {/* Delicate gold orbit */}
-                  <ellipse
-                    cx="130"
-                    cy="84"
-                    rx="108"
-                    ry="42"
-                    fill="none"
-                    stroke="url(#goldLine)"
-                    strokeWidth="0.9"
-                    strokeOpacity="0.6"
-                    transform="rotate(-10 130 84)"
-                  />
-                  {/* Three sculpted almond nail swatches */}
-                  <rect x="64" y="42" width="32" height="78" rx="16" fill="url(#nailRose)" />
-                  <path
-                    d="M72 58 Q80 50 88 58"
-                    fill="none"
-                    stroke="#FFFFFF"
-                    strokeWidth="2.2"
-                    strokeLinecap="round"
-                    strokeOpacity="0.85"
-                  />
-                  <rect x="114" y="26" width="34" height="92" rx="17" fill="url(#nailPearl)" />
-                  <ellipse cx="126" cy="54" rx="4.5" ry="18" fill="#FFFFFF" fillOpacity="0.48" />
-                  <rect x="166" y="46" width="32" height="74" rx="16" fill="url(#nailRose)" fillOpacity="0.88" />
-                  <path
-                    d="M172 104 Q182 82 192 66"
-                    fill="none"
-                    stroke="url(#goldLine)"
-                    strokeWidth="1.4"
-                    strokeLinecap="round"
-                  />
-                </svg>
-              </div>
-
-              <div className="space-y-2">
-                <p className="font-serif text-xl font-semibold text-espresso">
-                  {t.hero.featuredNoteTitle}
-                </p>
-                <p className="text-sm leading-relaxed text-taupe">{t.hero.featuredNoteDesc}</p>
-              </div>
-            </div>
-          </div>
+          {/* Right side intentionally left open so the persistent 3D Pearl/Gold sculpture breathes unobstructed */}
         </div>
 
         {/* Scroll Hint */}
