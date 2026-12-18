@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { SmoothScrollAndMotion, smoothScrollTo } from "@/components/SmoothScrollAndMotion";
+import { IntroArchReveal } from "@/components/IntroArchReveal";
 import { Navbar } from "@/components/Navbar";
 import { HeroSection } from "@/components/HeroSection";
 import { ServicesPricingSection } from "@/components/ServicesPricingSection";
@@ -52,6 +53,9 @@ export default function HomePage() {
 
   return (
     <div className="relative min-h-screen">
+      {/* Intro: Atelier Arch Window Reveal (chỉ phát 1 lần mỗi phiên, tắt khi reduced-motion) */}
+      <IntroArchReveal />
+
       {/* Layer 0: Persistent 3D WebGL Canvas + Cashmere fallback backdrop + Lenis/GSAP engine */}
       <SmoothScrollAndMotion />
 
